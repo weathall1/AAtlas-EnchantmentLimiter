@@ -1,27 +1,43 @@
-# EnchantmentLimiter
+# 🛡️ AAtlas EnchantmentLimiter
 
-A high-performance, lightweight, and professional enchantment limitation plugin for Spigot 1.21.4+.
+![Version](https://img.shields.io/badge/version-1.0.0-green.svg)
+![Platform](https://img.shields.io/badge/platform-Paper%20/%20Spigot-gold.svg)
+![Java](https://img.shields.io/badge/java-21%2B-orange.svg)
 
-## Features
+**AAtlas EnchantmentLimiter** is a high-performance, lightweight enchantment limitation plugin for Spigot 1.21.4+. It allows server owners to strictly control enchantment levels across all acquisition methods, ensuring game balance and a fair PvP environment.
+
+---
+
+## ✨ Features
+
 - **Global Limits**: Set maximum levels for every vanilla enchantment (including 1.21+ Density, Breach, Wind Burst).
-- **Intelligent Anvil Logic**: Prevents upgrades but allows pre-existing over-leveled items to be combined (Scenario C compliance).
-- **Natural Acquisition Blocking**: Automatically strips or caps enchantments from Loot Tables, Fishing, Mob Drops, and Villager Trades.
-- **Interactive GUI**: Manage all limits in-game via a paginated editor.
-- **I18n Support**: Fully customizable messages via `messages.yml`.
-- **Developer API**: Easy integration for other plugins to read current limits.
-- **Performance Optimized**: Thread-safe operations and asynchronous configuration saving.
+- **Intelligent Anvil Logic**: Prevents upgrades beyond limits while allowing pre-existing over-leveled items to be combined safely.
+- **Natural Acquisition Blocking**: Automatically caps or strips illegal enchantments from Loot Tables, Fishing, Mob Drops, Villager Trades, and Enchanting Tables.
+- **Interactive GUI Editor**: Manage all enchantment limits in-game via a paginated editor menu.
+- **Performance Optimized**: Built with thread-safe operations and asynchronous configuration management to ensure zero impact on server TPS.
+- **I18n Ready**: Fully customizable messages and multi-language support.
 
-## Commands & Permissions
-- `/enchantlimiter` (Alias: `/el`): Opens the GUI editor.
-  - Permission: `enchantmentlimiter.admin`
-- `/el reload`: Reloads configuration and language files.
-  - Permission: `enchantmentlimiter.admin`
-- **Bypass**: Users with `enchantmentlimiter.bypass` ignore all restrictions.
+---
 
-## Configuration
-All limits are stored in `config.yml`. Setting a level to `0` completely disables the enchantment.
+## 🎮 Commands & Permissions
 
-## Installation
-1. Drop the jar into your `plugins` folder.
-2. Restart your server.
-3. Configure your limits via `/el` or `config.yml`.
+| Command | Description | Permission Node | Default |
+| :--- | :--- | :--- | :--- |
+| `/enchantlimiter` | Open the GUI limit editor | `aatlas.enchantmentlimiter.admin` | `op` |
+| `/el reload` | Reload the plugin configuration | `aatlas.enchantmentlimiter.admin` | `op` |
+
+---
+
+## 🔑 Permissions Reference
+
+### Bypass Node
+*   `aatlas.enchantmentlimiter.bypass` - Users with this permission ignore all enchantment restrictions (Anvils, Enchanting, etc.).
+
+---
+
+## 🛠️ Installation
+
+1. Download the latest `.jar` file.
+2. Place it in your server's `plugins` folder.
+3. Restart the server.
+4. Configure your limits via `/el` or in `plugins/AAtlas-EnchantmentLimiter/config.yml`.
