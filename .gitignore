@@ -1,0 +1,7 @@
+.idea/
+*.iml
+target/
+.gemini/
+PROJECT_PLAN.md
+
+.compound-engineering/*.local.yaml

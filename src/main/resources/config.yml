@@ -1,0 +1,42 @@
+# EnchantmentLimiter 2.5 - Global Configuration
+
+# Global Settings
+settings:
+  # The language file to use from the /lang/ folder (e.g., en_US, zh_TW)
+  language: en_US
+  
+  # Enable or disable anonymous bStats metrics
+  bstats: true
+  
+  # Enable detailed logging for enchantment restrictions in the console
+  enable-logging: true
+  
+  # Notify admins in-game when an enchantment is restricted (future feature)
+  admin-notifications: true
+
+# Acquisition Settings
+# Set to true to enforce limits, false to ignore (allow any level).
+acquisition-settings:
+  enchant-table: true
+  loot-generation: true
+  fishing: true
+  mob-drops: true
+  villager-trading: true
+  anvil: true
+
+# Enchantment Level Limits
+# Format: ENCHANTMENT_NAME: MAX_LEVEL
+# Example: SHARPNESS: 5
+# Set to 0 to completely disable the enchantment.
+enchantment-limits:
+  PROTECTION: 3
+  SHARPNESS: 4
+  EFFICIENCY: 5
+  UNBREAKING: 3
+  FORTUNE: 3
+  MENDING: 1
+  # 1.21+ New Enchantments
+  DENSITY: 0
+  BREACH: 0
+  WIND_BURST: 0
+  LUNGE: 2

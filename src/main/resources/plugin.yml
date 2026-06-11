@@ -1,0 +1,16 @@
+name: AATLAS-EnchantmentLimiter
+version: 1.0
+main: com.aatlas.enchantmentlimiter.EnchantmentLimiter
+api-version: '1.21'
+commands:
+  enchantlimiter:
+    aliases: [el]
+    description: Main command for AATLAS EnchantmentLimiter
+    permission: enchantmentlimiter.admin
+permissions:
+  enchantmentlimiter.admin:
+    description: Allow access to /el commands
+    default: op
+  enchantmentlimiter.bypass:
+    description: Bypass all enchantment limits
+    default: false

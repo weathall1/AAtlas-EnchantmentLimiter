@@ -1,0 +1,17 @@
+# EnchantmentLimiter Language File (English)
+
+prefix: "&8[&bEL&8] "
+no-permission: "&cYou do not have permission to execute this command."
+reload-success: "&aConfiguration and language files reloaded successfully!"
+
+gui:
+  title: "&8Enchant Editor | Page: {page}"
+  current-limit: "&eCurrent Max Level: &f{level}"
+  disabled: "&cSTATUS: COMPLETELY DISABLED"
+  left-click: "&aLeft-Click: +1 Level"
+  right-click: "&cRight-Click: -1 Level"
+  shift-click: "&7Shift-Click: Reset (No Limit)"
+  nav-next: "&eNext Page"
+  nav-prev: "&ePrevious Page"
+
+audit-log: "[Audit] Restricted {enchant}: {old} -> {new} ({source})"

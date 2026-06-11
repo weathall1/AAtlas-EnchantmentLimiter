@@ -1,0 +1,17 @@
+# EnchantmentLimiter Language File (Traditional Chinese)
+
+prefix: "&8[&bEL&8] "
+no-permission: "&c你沒有權限執行此指令。"
+reload-success: "&a設定檔與語言檔案已重新載入！"
+
+gui:
+  title: "&8附魔限制編輯器 | 頁數: {page}"
+  current-limit: "&e當前限制等級: &f{level}"
+  disabled: "&c狀態: 已完全禁用"
+  left-click: "&a左鍵: +1 等級"
+  right-click: "&c右鍵: -1 等級"
+  shift-click: "&7Shift-點擊: 重置 (無限制)"
+  nav-next: "&e下一頁"
+  nav-prev: "&e上一頁"
+
+audit-log: "[審計] 已限制 {enchant}: {old} -> {new} ({source})"
