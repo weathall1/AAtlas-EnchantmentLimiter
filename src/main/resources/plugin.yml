@@ -11,6 +11,6 @@ permissions:
   enchantmentlimiter.admin:
     description: Allow access to /el commands
     default: op
-  enchantmentlimiter.bypass:
+  aatlas.enchantmentlimiter.bypass:
     description: Bypass all enchantment limits
     default: false
