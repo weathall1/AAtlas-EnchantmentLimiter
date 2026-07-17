@@ -32,7 +32,7 @@ public class NaturalAcquisitionListener implements Listener {
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
     public void onEnchant(EnchantItemEvent event) {
         if (!plugin.getConfigManager().isEnchantTableEnabled()) return;
-        if (event.getEnchanter().hasPermission("aatlas.enchantmentlimiter.bypass")) return;
+        if (event.getEnchanter().hasPermission("enchantmentlimiter.bypass")) return;
 
         event.getEnchantsToAdd().entrySet().removeIf(entry -> {
             int allowedLevel = plugin.getEnchantmentRegistry().checkAndGetLimit("EnchantTable", entry.getKey(), entry.getValue());

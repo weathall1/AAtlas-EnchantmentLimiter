@@ -26,7 +26,7 @@ public class AnvilListener implements Listener {
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onPrepareAnvil(PrepareAnvilEvent event) {
         if (!plugin.getConfigManager().isAnvilEnabled()) return;
-        if (event.getView().getPlayer().hasPermission("aatlas.enchantmentlimiter.bypass")) return;
+        if (event.getView().getPlayer().hasPermission("enchantmentlimiter.bypass")) return;
 
         ItemStack left = event.getInventory().getItem(0);
         ItemStack right = event.getInventory().getItem(1);
