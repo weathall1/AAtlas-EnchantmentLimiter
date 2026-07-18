@@ -33,8 +33,11 @@ public class LanguageManager {
 
         File langFile = new File(langFolder, langCode + ".yml");
         if (!langFile.exists()) {
-            // Attempt to save default from resources
-            plugin.saveResource("lang/" + langCode + ".yml", false);
+            if (plugin.getResource("lang/" + langCode + ".yml") != null) {
+                plugin.saveResource("lang/" + langCode + ".yml", false);
+            } else {
+                plugin.getLogger().warning("Language resource lang/" + langCode + ".yml not found in jar.");
+            }
         }
 
         langConfig = YamlConfiguration.loadConfiguration(langFile);
@@ -43,7 +46,11 @@ public class LanguageManager {
         if (langConfig.getKeys(false).isEmpty() && !langCode.equals("en_US")) {
             plugin.getLogger().warning("Language file " + langCode + ".yml not found. Falling back to en_US.");
             langFile = new File(langFolder, "en_US.yml");
-            if (!langFile.exists()) plugin.saveResource("lang/en_US.yml", false);
+            if (!langFile.exists()) {
+                if (plugin.getResource("lang/en_US.yml") != null) {
+                    plugin.saveResource("lang/en_US.yml", false);
+                }
+            }
             langConfig = YamlConfiguration.loadConfiguration(langFile);
         }
     }
